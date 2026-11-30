@@ -82,7 +82,12 @@ FP8 stays unsupported on gfx928: `builtin_amdgcn_mmac_fp8` is a no-op for
 ## Files
 
 - `mqa_logits/test_mqa_logits.co` - the retargeted device blob (`mqa_logits_128x128x32`).
-- `mqa_logits/test_mqa_logits.co.disasm` - `llvm-objdump -d` listing, kept for review.
+
+The disassembly listing used for review is not checked in; regenerate it on demand:
+
+```
+/opt/dtk/aillvm/bin/llvm-objdump -d test_mqa_logits.co > test_mqa_logits.co.disasm
+```
 
 ## Porting the remaining trees
 
